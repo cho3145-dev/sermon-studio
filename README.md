@@ -2,7 +2,7 @@
 
 설교 영상(유튜브 주소·영상 파일)이나 설교문을 넣으면 AI가 핵심 메시지를 골라 자막과 제목이 들어간 9:16 세로 쇼츠 MP4로 만들어 주는 무료 Windows 프로그램입니다.
 
-- 다운로드: [Releases](../../releases/latest) 에서 `SermonStudio_v0.4.0_portable_win64.zip`
+- 다운로드: [Releases](../../releases/latest) 에서 `SermonStudio_v0.5.0_portable_win64.zip`
 - 소개·사용법: https://ai-gongjakso.tistory.com (AI공작소)
 
 ## 사용법
